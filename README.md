@@ -55,7 +55,7 @@ I'm passionate about building intelligent applications, developing data-driven s
 - Best Idea Award — IdeaSpark 2023, for an innovative healthcare AI solution.
 - A+ Grade — Capstone Project.
 
-[View Microsoft Certification](https://learn.microsoft.com/en-in/users/sanjanajaiswal-2222/credentials/certification/data-analyst-associate?tab=credentials-tab)
+**Microsoft Certificate:** [View my certification](https://learn.microsoft.com/api/credentials/share/en-in/SanjanaJaiswal-2222/C6C2F30FDC641C27?sharingId=720AB601E25E7069)
 
 ---
 
@@ -87,7 +87,7 @@ MIT Art, Design and Technology University, Pune | 2022–2026
 
 **GitHub:** [Explore my repositories](https://github.com/Sanjanajswal)
 
-**Microsoft Credential:** [View my certification](https://learn.microsoft.com/en-in/users/sanjanajaiswal-2222/credentials/certification/data-analyst-associate?tab=credentials-tab)
+**Microsoft Credential:** [View my certification](https://learn.microsoft.com/api/credentials/share/en-in/SanjanaJaiswal-2222/C6C2F30FDC641C27?sharingId=720AB601E25E7069)
 
 ---
 
